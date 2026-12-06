@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Clairvens Lapointe 👋🏾
 
-<!--
-**Clairvesn/Clairvesn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Graduate Student | CompTIA Security+ Certified**
 
-Here are some ideas to get you started:
+Governance, Risk & Compliance | IT Audit | Cybersecurity Risk Management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a cybersecurity graduate student with a Bachelor of Science in Cybersecurity from the University at Albany and a CompTIA Security+ certification.
+
+My professional interests include cybersecurity governance, risk management, IT auditing, regulatory compliance, and third-party risk management.
+
+I am building practical experience through hands-on cybersecurity projects, simulated security assessments, and real-world case study analysis.
+
+## Technical & Professional Skills
+
+- Risk & Compliance
+- Security Control Evaluation
+- IT Security Auditing
+- Risk Assessment
+- Third-Party Risk Analysis
+- Security Policy Development
+- Identity & Access Management
+- Remediation Planning
+
+## Frameworks & Standards
+
+NIST CSF · NIST SP 800-53 · NIST SP 800-207 · ISO 27001/27002 · SOC 2 · PCI DSS · HIPAA · CIS Controls
+
+*Frameworks studied or referenced through coursework and projects.*
+
+## Featured Projects
+
+### [PCI DSS – IT Security Audit & Compliance](https://github.com/Clairvesn/PCI-DSS-IT-Security-Audit-Compliance)
+
+Simulated security audit focused on control evaluation, compliance gaps and remediation recommendations.
+
+### [Healthcare Security & HIPAA Compliance Analysis](https://github.com/Clairvesn/Healthcare-Security-Compliance-Analysis-Healthcare-Study-)
+
+Regulatory compliance and cybersecurity risk analysis using the Anthem data breach as a case study.
+
+## Currently Developing
+
+- Cloud security and governance (AWS & Azure)
+- Active Directory security auditing
+- Risk registers and control assessments
+- Third-party risk management
+- AI security and governance
+
+## Education & Certification
+
+- **Cybersecurity Graduate Studies** — Currently pursuing
+- **Bachelor of Science in Cybersecurity** — University at Albany (SUNY)
+- **CompTIA Security+** — Professional certification
+
+## Career Interests
+
+Open to opportunities in GRC, IT Audit, Third-Party Risk Management, Cybersecurity Risk, and Security Compliance.
+
+*Committed to continuous learning and translating cybersecurity knowledge into practical business solutions.*
