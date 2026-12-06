@@ -39,14 +39,6 @@ Simulated security audit focused on control evaluation, compliance gaps and reme
 
 Regulatory compliance and cybersecurity risk analysis using the Anthem data breach as a case study.
 
-## Currently Developing
-
-- Cloud security and governance (AWS & Azure)
-- Active Directory security auditing
-- Risk registers and control assessments
-- Third-party risk management
-- AI security and governance
-
 ## Education & Certification
 
 - **Cybersecurity Graduate Studies** — Currently pursuing
