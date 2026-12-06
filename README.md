@@ -31,6 +31,10 @@ NIST CSF · NIST SP 800-53 · NIST SP 800-207 · ISO 27001/27002 · SOC 2 · PCI
 
 ## Featured Projects
 
+### [GRC Portfolio](https://github.com/Clairvesn/GRC-Portfolio)
+
+Central hub for hands-on GRC assignments, project roadmap and reviewed deliverables. Planned projects are clearly distinguished from completed work.
+
 ### [PCI DSS – IT Security Audit & Compliance](https://github.com/Clairvesn/PCI-DSS-IT-Security-Audit-Compliance)
 
 Simulated security audit focused on control evaluation, compliance gaps and remediation recommendations.
